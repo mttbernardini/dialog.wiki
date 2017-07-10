@@ -1,5 +1,3 @@
-# Asynchronous Modal Dialog - AMD #
-
 ## The differences ##
 
 There are various types of dialog windows, generally they are divided into Modal dialogs and Modeless dialogs.
