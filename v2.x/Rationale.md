@@ -54,7 +54,7 @@ This project is shared with the MIT license.
 Please refer to the LICENSE file for further information.
 
 
-[issues]:  https://github.com/mttbernardin/dialog/issues
+[issues]:  https://github.com/mttbernardini/dialog/issues
 [changes]: https://github.com/mttbernardini/dialog/blob/master/changelog.md
 [demo]:    https://mttbernardini.github.io/dialog/demo.html
 [author]:  https://twitter.com/mttbernardini
