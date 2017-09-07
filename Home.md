@@ -16,13 +16,12 @@ dialog(prop); // Shows the dialog box
 
 ## Resources ##
 
-- v2.x
-  - [Rationale][rat2]
-  - [Documentation][doc2]
+- [Rationale][rat]
+- [v2.x Documentation][doc2]
 
 
-[rat2]: https://github.com/mttbernardini/dialog/wiki/Rationale
-[doc2]: https://github.com/mttbernardini/dialog/wiki/Documentation
+[rat]:  https://github.com/mttbernardini/dialog/wiki/Rationale
+[doc2]: https://github.com/mttbernardini/dialog/wiki/v2.x-Documentation
 
 
 ## License and sharing ##
