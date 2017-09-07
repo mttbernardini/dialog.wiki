@@ -46,15 +46,6 @@ You can also see the changelog of the various releases with the date of when the
 Please refer to the [changelog.md][changes] file.
 
 
-## License and sharing ##
-
-Made by: Matteo Bernardini, [@mttbernardini][author].
-
-This project is shared with the MIT license.  
-Please refer to the LICENSE file for further information.
-
-
 [issues]:  https://github.com/mttbernardini/dialog/issues
 [changes]: https://github.com/mttbernardini/dialog/blob/master/changelog.md
 [demo]:    https://mttbernardini.github.io/dialog/demo.html
-[author]:  https://twitter.com/mttbernardini

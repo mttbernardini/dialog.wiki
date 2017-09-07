@@ -23,3 +23,11 @@ dialog(prop); // Shows the dialog box
 
 [rat2]: https://github.com/mttbernardini/dialog/wiki/Rationale
 [doc2]: https://github.com/mttbernardini/dialog/wiki/Documentation
+
+
+## License and sharing ##
+
+Made by: Matteo Bernardini, [@mttbernardini][author].  
+This project is licensed under the MIT license.
+
+[author]:  https://github.com/mttbernardini
