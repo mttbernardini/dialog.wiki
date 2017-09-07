@@ -14,14 +14,20 @@ dialog(prop); // Shows the dialog box
 ```
 
 
+## How to include ##
+
+The inclusion on a project is really simple and only consist of adding the script and the default stylesheet:
+
+```html
+<link rel="stylesheet" type="text/css" href="/path/to/dialog_default.css">
+<script type="text/javascript" src="/path/to/dialog.js"></script>
+```
+
+
 ## Resources ##
 
 - [Rationale][rat]
 - [v2.x Documentation][doc2]
-
-
-[rat]:  https://github.com/mttbernardini/dialog/wiki/Rationale
-[doc2]: https://github.com/mttbernardini/dialog/wiki/v2.x-Documentation
 
 
 ## License and sharing ##
@@ -29,4 +35,7 @@ dialog(prop); // Shows the dialog box
 Made by: Matteo Bernardini, [@mttbernardini][author].  
 This project is licensed under the MIT license.
 
+
+[rat]:  https://github.com/mttbernardini/dialog/wiki/Rationale
+[doc2]: https://github.com/mttbernardini/dialog/wiki/v2.x-Documentation
 [author]:  https://github.com/mttbernardini
