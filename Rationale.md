@@ -2,21 +2,21 @@
 
 There are different types of dialog windows, generally they are divided into Modal dialogs and Modeless dialogs.
 
-The difference between those is that the first requires an input from the user, it cannot be hidden and it doesn't allow to focus the opener window until the dialog is closed.
+The difference between those is that the former require an input from the user, they cannot be hidden and don't allow to interact with the webpage until the dialog is closed.
 
-The latter instead allows to focus the opener window cause it doesn't require response from the user, so it can be hidden too.
+The latter instead allow to interact with the webpage because they don't require action from the user, so they can be ignored too.
 
 
 ## The problem ##
 
-What are the behaviors of the modal dialogs and modeless dialogs in JavaScript? The modal dialogs block the execution of the script until the user closes them, and the modeless dialogs don't exist in pure JavaScript.
+What are the behaviors of the modal dialogs and modeless dialogs in JavaScript? The modal dialogs block the execution of JS until the user closes them, and the modeless dialogs don't exist in pure JS.
 
-Therefore, if you need to show a modal dialog to the user and asynchronously execute other code in JavaScript, you can't by using the default dialogs offered by JavaScript (`alert()`, `prompt()` and `confirm()`), because they block JS execution.
+Therefore, if you need to show a modal dialog to the user and asynchronously execute other code, you can't by using the default dialogs offered by JavaScript (`alert()`, `prompt()` and `confirm()`), because they block code execution.
 
 
 ## The solution ##
 
-If you use JQuery in you project you may easilly find a nice plugin which does this task (also better than this library). However, if you're not planning to use JQuery, it seems meaningless to import that huge framework only to integrate a plugin: at this point this library could be your solution if you only need the customizable but lightweight dialogs and nothing else.
+If you use JQuery in you project you may easily find a nice plugin which does this task (also better than this library). However, if you're not planning to use JQuery, it seems meaningless to import such a framework only to integrate a plugin: at this point this library could be your solution if you only need the customizable but lightweight dialogs and nothing else.
 
 I made a library that provides a function named `dialog()`, which displays an asynchronous modal dialog: *modal*, because the user is required to take action, *asynchronous*, because it doesn't block JS execution.
 
