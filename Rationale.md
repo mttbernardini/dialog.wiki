@@ -2,7 +2,7 @@
 
 There are different types of dialog windows, generally they are divided into Modal dialogs and Modeless dialogs.
 
-The difference between those is that the former require an input from the user, they cannot be hidden and don't allow to interact with the webpage until the dialog is closed.
+The difference between those is that the former require an input from the user, they cannot be hidden and they don't allow interaction with the webpage until the dialog is closed.
 
 The latter instead allow to interact with the webpage because they don't require action from the user, so they can be ignored too.
 
@@ -24,6 +24,7 @@ I made a library that provides a function named `dialog()`, which displays an as
 ## Documentation ##
 
 You can read a short but effective documentation at the beginning of the `dialog.js` file.
+
 A more exhaustive documentation is provided in the `Documentation` pages.
 
 
@@ -40,7 +41,7 @@ The software (script and stylesheet) is compatible with all major browsers:
 
 The stylesheet is W3C valid. A prefixer (like [-prefix-free][prefixer]) might be needed in order to add vendor prefixes for browsers which need them.
 
-The software is provided with NO WARRANTY and AS IS. If you find bugs you can report them on the [github project issues][issues].
+The software is provided with NO WARRANTY and AS IS. If you find bugs you are welcome to report them on the [github project issues][issues].
 
 
 ## Changelog ##
